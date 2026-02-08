@@ -28,6 +28,7 @@ export default defineConfig({
   description: globalConfig.description,
   // plz use vercel!!!!!!!
   cleanUrls: true,
+  appearance: "dark",
   srcDir: "./src",
   vite: {
     resolve: {
