@@ -13,44 +13,44 @@ const languageMap: Record<string, any> = { zh, en };
 // hey !!! you !!!
 // change it to "zh" if you want to use Chinese
 // website language (zh / en)
-const defaultLanguage = "en";
+const defaultLanguage = "zh";
 const languageFile = languageMap[defaultLanguage] || en; // do not edit it
 
 // CONFIGS ----------------------------------------------------------------------
 export const globalConfig = {
-  title: "Silvaire's Blog", // title
-  description: "Per Aspera Ad Astra", // description
-  author: "Silvaire", // your name
+  title: "夜墨·个人博客", // title
+  description: "参考 Vue 指南布局的极简深色个人博客。", // description
+  author: "夜墨", // your name
   favicon:
-    "https://wsrv.nl/?url=avatars.githubusercontent.com/u/184231508?s=400&u=0a370792ba6bbb95a04d309171b562bcd7283a0f&v=4&mask=circle", // favicon (suggest: circle mask)
-  url: "https://qwq.blue", // main url (https://xxxx.xxx)
+    "https://avatars.githubusercontent.com/u/583231?v=4", // favicon (suggest: circle mask)
+  url: "https://example.com", // main url (https://xxxx.xxx)
   blogBase: {
     type: "github", // github / gitea
     giteaUrl: "https://gitea.com", // if the type is gitea, fill in the gitea url like: https://gitea.com
     repo: "silvaire-qwq/Miracle", // the repo of ur blog
   },
-  dateCreated: "2024-08-23", // date created (YYYY-MM-DD)
+  dateCreated: "2024-09-18", // date created (YYYY-MM-DD)
 
   // theme setting
   styles: {
     color: {
-      hue: 280,
+      hue: 220,
       intensity: {
-        light: 20, // suggestion: 20
-        dark: 20, // suggestion: 15 ~ 20
+        light: 12, // suggestion: 20
+        dark: 10, // suggestion: 15 ~ 20
       },
       lightness: {
-        light: 50, // suggestion: 50
-        dark: 55, // suggestion: 55 (it looks like catppuccin + mauve when hue is 300)
+        light: 52, // suggestion: 50
+        dark: 30, // suggestion: 55 (it looks like catppuccin + mauve when hue is 300)
       },
     },
     visual: {
-      transition: 10, // x[s(second(s))] / 100 | e.g. 10 -> 0.1s (default)
-      gap: 12, // x[px]
-      radius: 26, // x[px]
+      transition: 12, // x[s(second(s))] / 100 | e.g. 10 -> 0.1s (default)
+      gap: 14, // x[px]
+      radius: 20, // x[px]
       transparent: false, // transparent? (for year & artist)
       uppercase: false, // CATEGORIES / Categories
-      mono: true, // use monospace font for title
+      mono: false, // use monospace font for title
       cardHover: {
         scale: 1.03,
         maxMove: 8,
@@ -62,50 +62,35 @@ export const globalConfig = {
   // homepage setting (when globalConfig.modules.banner is a url)
   homePage: {
     avatar:
-      "https://wsrv.nl/?url=avatars.githubusercontent.com/u/184231508?s=400&u=0a370792ba6bbb95a04d309171b562bcd7283a0f&v=4", // your avatar
-    city: "Hedong, Tianjin", // your location
+      "https://avatars.githubusercontent.com/u/583231?v=4", // your avatar
+    city: "杭州 · China", // your location
     introduce:
-      "Awa middle schowol stuwudent whowo is leawarning frowont-end develowopment~!", // introduce your self
+      "以 Vue 指南的清晰结构为灵感，记录设计、代码与生活的微光。", // introduce your self
 
     // modules
     modules: {
       banner: "avatar", // img url or "avatar"
-      about: false, // about
-      lastMoment: true, // last moment
+      about: true, // about
+      lastMoment: false, // last moment
       recentPosts: true, // recent posts
-      projects: true, // projects (very sloooooow)
-      musics: true, // music list
+      projects: false, // projects (very sloooooow)
+      musics: false, // music list
       techStack: true, // tech stack
-      friends: true, // friends
+      friends: false, // friends
     },
 
     // stacks (https://cdn.jsdelivr.us/gh/devicons/devicon/icons/${stack.icon}/${stack.icon}-original.svg)
     stacks: [
-      { name: "Arch Linux", icon: "archlinux" },
-      { name: "CSS", icon: "css3" },
-      { name: "HTML", icon: "html5" },
-      { name: "Linux", icon: "linux" },
       { name: "Vue", icon: "vuejs" },
-      { name: "JSON", icon: "json" },
-      { name: "JavaScript", icon: "javascript" },
-      { name: "PNPM", icon: "pnpm" },
-      { name: "Visual Studio Code", icon: "vscode" },
-      { name: "VSCodium", icon: "vscodium" },
-      { name: "TypeScript", icon: "typescript" },
-      { name: "Node.js", icon: "nodejs" },
       { name: "Vite", icon: "vitejs" },
-      { name: "Vim", icon: "vim" },
-      { name: "Neovim", icon: "neovim" },
-      { name: "Windows", icon: "windows11" },
-      { name: "Git", icon: "git" },
-      { name: "NPM", icon: "npm" },
-      { name: "Yarn", icon: "yarn" },
-      { name: "Tailwind CSS", icon: "tailwindcss" },
-      { name: "Docker", icon: "docker" },
+      { name: "TypeScript", icon: "typescript" },
+      { name: "Figma", icon: "figma" },
+      { name: "CSS", icon: "css3" },
+      { name: "Node.js", icon: "nodejs" },
     ],
   },
 
-  github: "silvaire-qwq", // your github username
+  github: "example", // your github username
 
   // navigation items
   nav: [
